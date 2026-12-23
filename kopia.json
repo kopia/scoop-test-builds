@@ -1,16 +1,16 @@
 {
-    "version": "20261222.0.60231",
+    "version": "20261223.0.45543",
     "description": "Fast and secure open source backup.",
     "homepage": "https://kopia.io/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kopia/kopia-test-builds/releases/download/v20261222.0.60231/kopia-20261222.0.60231-windows-x64.zip",
+            "url": "https://github.com/kopia/kopia-test-builds/releases/download/v20261223.0.45543/kopia-20261223.0.45543-windows-x64.zip",
             "bin": [
                 "kopia.exe"
             ],
-            "hash": "80936b316f65690247c56922e5450b7b795d30548a9788225f3dc473a89c5919",
-            "extract_dir": "kopia-20261222.0.60231-windows-x64"
+            "hash": "37c131977fcc51fdf1c2a0f1dabc3045f52883dda187827ee8e0d7d9a72cdd9c",
+            "extract_dir": "kopia-20261223.0.45543-windows-x64"
         }
     }
 }
